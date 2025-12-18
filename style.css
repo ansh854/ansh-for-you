@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    color: white;
+    overflow-x: hidden;
+}
+
+.lock {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.lock-box {
+    background:rgba(255,255,255,0.2);
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.lock-box input, .lock-box button {
+    padding:10px;
+    border-radius:20px;
+    border:none;
+    margin-top:10px;
+}
+
+.container {
+    max-width:850px;
+    margin:auto;
+    padding:30px;
+    text-align:center;
+}
+
+h1 {
+    font-size:55px;
+}
+
+.card {
+    background:rgba(255,255,255,0.2);
+    padding:25px;
+    border-radius:15px;
+    margin:20px 0;
+}
+
+/* 🔥 UPDATED: remove numbers + add heart */
+.card ol {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.card ol li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.card ol li::before {
+    content: "💖 ";
+}
+
+/* Gallery */
+.gallery {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+    gap:12px;
+}
+
+.gallery img {
+    width:100%;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.gallery img:hover {
+    transform:scale(1.1);
+}
+
+/* Gift */
+.gift {
+    width:120px;
+    cursor:pointer;
+    animation:shake 1.5s infinite;
+}
+
+@keyframes shake {
+    0%{transform:rotate(0)}
+    25%{transform:rotate(5deg)}
+    50%{transform:rotate(-5deg)}
+    75%{transform:rotate(5deg)}
+    100%{transform:rotate(0)}
+}
+
+/* Music button */
+.music-btn {
+    position:fixed;
+    top:20px;
+    right:20px;
+    width:50px;
+    border-radius:50%;
+}
+
+/* Floating hearts */
+.heart {
+    position:fixed;
+    bottom:-10px;
+    font-size:20px;
+    animation:floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    from {transform:translateY(0);opacity:1;}
+    to {transform:translateY(-800px);opacity:0;}
+}

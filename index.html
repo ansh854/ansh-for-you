@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Private Diary 🔐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="lock">
+
+<div class="lock-box">
+    <h2>🔐 Love Diary</h2>
+    <p>Only for someone special 💖</p>
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="checkPassword()">Enter</button>
+    <p id="error"></p>
+</div>
+
+<script>
+function checkPassword(){
+    if(document.getElementById("password").value === "ansh"){
+        window.location.href = "home.html";
+    } else {
+        document.getElementById("error").innerText = "Wrong password 🥺";
+    }
+}
+</script>
+
+</body>
+</html>
